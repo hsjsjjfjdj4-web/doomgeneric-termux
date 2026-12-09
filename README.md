@@ -12,3 +12,8 @@ Termux port of `doomgeneric` with software RGB/PPM frame output (`640x400`) and 
 pkg install clang make
 make -f Makefile.termux CC=clang
 ./doomgeneric -iwad /path/to/DOOM1.WAD
+
+
+
+
+Co-authored-by: Gemini <gemini@google.com>
